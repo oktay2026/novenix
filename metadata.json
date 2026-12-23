@@ -1,0 +1,6 @@
+{
+  "name": "Novenix Teknoloji",
+  "description": "Ataşehir, İstanbul merkezli elektronik Ar-Ge, gömülü sistemler, akıllı dolap teknolojileri ve endüstriyel otomasyon çözümleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
